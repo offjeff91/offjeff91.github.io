@@ -25,7 +25,7 @@ p { margin: 4px 0; }
 <div class="contact">São Paulo, Brazil (UTC−3), remote <span class="sep">·</span> <a href="mailto:offjeff91@gmail.com">offjeff91@gmail.com</a> <span class="sep">·</span> <a href="https://linkedin.com/in/jeffersonfernandes91">linkedin.com/in/jeffersonfernandes91</a> <span class="sep">·</span> <a href="https://offjeff91.github.io">offjeff91.github.io</a></div>
 
 <h2>Summary</h2>
-<p>Senior backend engineer with 15+ years in software and Ruby on Rails since 2011, remote for Canadian companies since 2021. Keeps Rails platforms fast and up to date, including zero-downtime upgrades to Rails 8. Works comfortably with data, from PostgreSQL query optimization to ETL pipelines on AWS and Hadoop. Builds with AI: agents, RAG, evals and an MCP server in production, plus LLM-assisted development with Claude Code.</p>
+<p>Senior backend engineer with 15+ years in software and Ruby on Rails since 2011, remote for Canadian companies since 2022. Keeps Rails platforms fast and up to date, including zero-downtime upgrades to Rails 8. Works comfortably with data, from PostgreSQL query optimization to ETL pipelines on AWS and Hadoop. Builds with AI: agents, RAG, evals and an MCP server in production, plus LLM-assisted development with Claude Code.</p>
 
 <h2>Experience</h2>
 
@@ -45,7 +45,7 @@ p { margin: 4px 0; }
 </ul></div>
 
 <div class="job">
-<div class="head">TridentAB (by SmartFlowLabs) — Senior Software Engineer (contract, part-time, remote) <span class="sep">|</span> <span class="dt">Aug 2021 – Jun 2023</span> <span class="sep">|</span> <span class="pl">Quebec, Canada</span></div>
+<div class="head">TridentAB (by SmartFlowLabs) — Senior Software Engineer (contract, part-time, remote) <span class="sep">|</span> <span class="dt">May 2022 – Jul 2023</span> <span class="sep">|</span> <span class="pl">Quebec, Canada</span></div>
 <div class="stack">Stack: React, Node.js, Shopify, MongoDB, Heroku</div>
 <ul>
 <li>Built A/B testing for Shopify merchants’ products and a React visual editor that lets shoppers change store elements.</li>
@@ -54,10 +54,12 @@ p { margin: 4px 0; }
 </ul></div>
 
 <div class="job">
-<div class="head">Vizir Software Studio <span class="sep">|</span> <span class="dt">Nov 2011 – Jul 2021</span> <span class="sep">|</span> <span class="pl">São Paulo, Brazil</span></div>
-<div class="sub-role"><span class="pn">Tech Lead (remote)</span> <span class="sep">|</span> <span class="dt">Jun 2020 – Jul 2021</span></div>
-<ul><li>Led the team’s code reviews, mentored engineers, prioritized work with project managers and onboarded new engineers.</li></ul>
-<div class="sub-role"><span class="pn">Senior Software Engineer</span> <span class="sep">|</span> <span class="dt">Oct 2014 – May 2020</span></div>
+<div class="head">Sabbatical year — Gap year <span class="sep">|</span> <span class="dt">Jan 2021 – May 2022</span></div>
+</div>
+
+<div class="job">
+<div class="head">Vizir Software Studio — Senior Software Engineer (remote) <span class="sep">|</span> <span class="dt">Mar 2013 – Jan 2021</span> <span class="sep">|</span> <span class="pl">São Paulo, Brazil</span></div>
+<div class="stack"><i>Several clients and stacks.</i></div>
 <div class="stack">Stack: Ruby on Rails, PostgreSQL, React, Node.js, TypeScript, GraphQL, Python, Vue.js, AngularJS, AWS, Terraform, Elasticsearch, Hadoop</div>
 <ul>
 <li>Abril Big Data: designed and deployed an ETL pipeline from Amazon S3 into Elasticsearch on AWS Data Pipeline, wrote Hadoop MapReduce batch jobs in Apache Pig, and built the Rails app that runs complex queries over the processed data.</li>
@@ -65,13 +67,7 @@ p { margin: 4px 0; }
 <li>JCPM: built a microservice on AWS Lambda (Node.js, Terraform) for a marketplace connecting retailers across e-commerce platforms.</li>
 <li>Jornal do Comércio: built an interactive Rails + AngularJS quiz that captures reader leads.</li>
 </ul>
-<div class="sub-role"><span class="pn">Software Engineer</span> <span class="sep">|</span> <span class="dt">Nov 2011 – Mar 2014</span></div>
-<ul><li>Built web applications in Ruby on Rails and jQuery.</li></ul>
 </div>
-
-<div class="job">
-<div class="head">VTX Software — Software Engineer <span class="sep">|</span> <span class="dt">Mar 2014 – Oct 2014</span> <span class="sep">|</span> <span class="pl">São Paulo, Brazil</span></div>
-<ul><li>Maintained the Node.js API behind a mobile wallet product.</li></ul></div>
 
 <div class="job">
 <div class="head">Earlier experience <span class="sep">|</span> <span class="dt">Oct 2008 – Oct 2011</span></div>
@@ -81,23 +77,7 @@ p { margin: 4px 0; }
 </ul></div>
 
 <h2>Projects</h2>
-<div class="job">
-<div class="head">meajudaí — Founder &amp; Developer (side project) <span class="sep">|</span> <span class="dt">2026 – present</span> <span class="sep">|</span> <span class="pl"><a href="https://app.meajud.ai">app.meajud.ai</a></span></div>
-<div class="stack">Stack: Ruby on Rails 8, PostgreSQL, pgvector, Hotwire (Turbo, Stimulus), PWA, MCP, Anthropic Claude API, Claude Code, Docker, Kamal, Hetzner, Playwright</div>
-<ul>
-<li>Built and operate a Rails + PostgreSQL app for Brazilian households: expense splitting (equal, by amount, by %, multiple payers), settlements with Pix QR codes, tasks and kanban, recurring bills, budgets and savings goals.</li>
-<li>Built an MCP server (Streamable HTTP) so AI assistants can read and write the app’s data, every call scoped to the user and group.</li>
-<li>Built an AI agent in Rails (Nov 2026): hand-written tool-calling loop on the Anthropic Messages API with Claude Haiku and prompt caching; one catalog of 51 MCP tools serves both external assistants and the in-app agent, scoped to the group (3 cross-group leaks found and fixed with tests before production).</li>
-<li>Added human-in-the-loop writes: the agent only proposes expenses, tasks, list items and settlements; nothing is saved until the person confirms, with a lock against double taps.</li>
-<li>Built RAG over expenses with pgvector (256-dim, cosine) and a local hashing embedder (no network, no cost), with text-search fallback.</li>
-<li>Wrote evals: retrieval recall@5 of 0.963 on the tuning set and 0.615 on a frozen held-out set, run in the test suite; agent eval against the real API passes 13/13 cases at ~US$0.0003 per question.</li>
-<li>Shipped it LGPD-ready: explicit dated consent, behind a feature flag, inert without an API key, privacy policy naming Anthropic as processor; email never sent to the model.</li>
-<li>Built a WhatsApp channel (Meta Cloud API) with deterministic Portuguese free-text parsing for expenses and tasks.</li>
-<li>Built receipt OCR with Tesseract and measured reading quality against 42 synthetic receipts with an answer key.</li>
-<li>Added per-route request metrics (time, DB time, query count) and a query-budget test that fails when a list screen starts querying per row.</li>
-<li>Runs on one Arm VM (Hetzner) with Kamal, pull-based automatic deploys and daily pg_dump backups; installable PWA.</li>
-<li>Development driven by Claude Code subagents (UX, UI, mobile, performance) with Playwright checks at mobile width.</li>
-</ul></div>
+<p><b>Active Object</b> <span class="sep">|</span> Ruby <span class="sep">|</span> May 2025 – present <span class="sep">|</span> <a href="https://github.com/offjeff91/active_object">github.com/offjeff91/active_object</a></p>
 
 <h2>Technologies</h2>
 <p><b>Languages:</b> Ruby, SQL, JavaScript, TypeScript, Python, C#.</p>
@@ -108,9 +88,10 @@ p { margin: 4px 0; }
 <p><b>Frontend and testing:</b> React, Vue.js, AngularJS, AG Grid, HTML, CSS, PWA, Shopify, Playwright.</p>
 
 <h2>Education</h2>
-<p><b>Bachelor’s degree, Computer Information Systems</b> <span class="sep">|</span> Universidade de São Paulo (USP) <span class="sep">|</span> Mar 2010 – Dec 2014</p>
+<p><b>Bachelor’s degree, Information Systems</b> <span class="sep">|</span> Universidade de São Paulo (USP) <span class="sep">|</span> Mar 2010 – Dec 2014</p>
 <p>Extracurricular: organized tech events on campus and taught an introduction to Ruby on Rails twice.</p>
+<p><b>Postgraduate studies in Political Science</b> <span class="sep">|</span> FESPSP - Fundação Escola de Sociologia e Política de São Paulo <span class="sep">|</span> Aug 2025 – Dec 2026</p>
 
 <h2>Languages</h2>
-<p>English (fluent), Spanish (fluent), Portuguese (native).</p>
+<p>English (fluent), Spanish (fluent), French (limited working proficiency), Portuguese (native).</p>
 </body></html>

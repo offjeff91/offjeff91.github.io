@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jefferson Fernandes | Senior Backend Engineer · Ruby on Rails, PostgreSQL, AI</title>
-<meta name="description" content="Senior backend engineer with 15+ years in software and Ruby on Rails since 2011. PostgreSQL performance, zero-downtime upgrades, AI agents and MCP, data pipelines. Remote for Canadian companies since 2021.">
+<meta name="description" content="Senior backend engineer with 15+ years in software and Ruby on Rails since 2011. PostgreSQL performance, zero-downtime upgrades, AI agents and MCP, data pipelines. Remote for Canadian companies since 2022.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
@@ -151,6 +151,7 @@
     <ul>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#stack">Stack</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -203,7 +204,7 @@
     <div class="hero-text">
     <h1>Jefferson Fernandes</h1>
     <p class="role">Senior Backend Engineer · Ruby on Rails &amp; PostgreSQL · AI agents &amp; MCP</p>
-    <p class="intro">I've been building backends with Ruby on Rails since 2011. I keep Rails platforms fast and up to date, and I know my way around data, from PostgreSQL tuning to ETL pipelines. I also build with AI: agents, RAG, evals and an MCP server, all running in production.</p>
+    <p class="intro">I've been building backends with Ruby on Rails since 2011, and for the last few years I've worked remotely for Canadian companies. I keep Rails platforms fast and up to date, and I know my way around data, from PostgreSQL tuning to ETL pipelines. I also build with AI: agents, RAG, evals and an MCP server, all running in production.</p>
     <p class="intro">São Paulo, Brazil · UTC−3 · remote</p>
     <div class="markets" aria-label="Markets worked in">
       <span class="market">🇨🇦 Canada · 100% remote, 2 companies</span>
@@ -212,7 +213,7 @@
     <div class="focus" aria-label="Focus areas">
       <button type="button" data-focus="Ruby on Rails">Ruby on Rails</button>
       <button type="button" data-focus="PostgreSQL">PostgreSQL</button>
-      <button type="button" data-focus="MCP">AI agents &amp; MCP</button>
+      <button type="button" data-focus="Claude Code">AI agents &amp; MCP</button>
       <button type="button" data-focus="AWS Data Pipeline">Data pipelines</button>
     </div>
     <div class="hero-links">
@@ -235,9 +236,23 @@
   <div class="wrap">
     <h2>Education</h2>
     <div class="edu">
-      <h3>Bachelor's degree, Computer Information Systems</h3>
+      <h3>Bachelor's degree, Information Systems</h3>
       <p><a href="https://www.usp.br" target="_blank" rel="noopener">Universidade de São Paulo (USP)</a> · Mar 2010 – Dec 2014</p>
       <p>Extracurricular: organized tech events on campus, and taught an introduction to Ruby on Rails twice.</p>
+    </div>
+    <div class="edu">
+      <h3>Postgraduate studies in Political Science</h3>
+      <p>FESPSP - Fundação Escola de Sociologia e Política de São Paulo · Aug 2025 – Dec 2026</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="edu">
+      <h3>Active Object</h3>
+      <p><a href="https://github.com/offjeff91/active_object" target="_blank" rel="noopener">github.com/offjeff91/active_object</a> · Ruby · May 2025 – present</p>
     </div>
   </div>
 </section>
@@ -376,51 +391,8 @@
       ]
     },
     {
-      role: "Founder & Developer", company: "meajudaí (side project)", url: "https://app.meajud.ai",
-      when: "2026 – now", place: "Brazil", flag: "🇧🇷", remote: "Personal project",
-      open: true, inherit: true,
-      stack: ["Ruby on Rails", "PostgreSQL", "pgvector", "Hotwire", "PWA", "MCP", "Anthropic Claude", "Claude Code", "Docker", "Kamal", "Hetzner", "Playwright"],
-      note: "App for Brazilian households: shared expenses with splitting, tasks, shopping lists, budget, fixed bills and civic reminders. Built and run end to end, in production at app.meajud.ai.",
-      projects: [
-        {
-          name: "Product", stack: [],
-          bullets: [
-            "Expense splitting (equal, by amount, by %, multiple payers) and \"who owes whom\" with Pix QR codes.",
-            "Tasks, projects with kanban, recurring bills, budget, savings goals and a monthly overview.",
-            "Public no-login civic reminders (MEI tax, elections, Bolsa Família) via ICS feeds."
-          ]
-        },
-        {
-          name: "AI agent: \"Pergunte ao meajudaí\" (Nov 2026)", stack: ["Anthropic Claude", "pgvector", "MCP"],
-          bullets: [
-            "Tool-calling loop written by hand on the Anthropic Messages API (Claude Haiku, prompt caching); the same 51-tool MCP catalog serves external assistants and the in-app agent, scoped to the group.",
-            "Human in the loop: the agent only proposes expenses, tasks, list items and settlements; nothing is saved until the person confirms.",
-            "RAG over expenses with pgvector and a local hashing embedder (no network, no cost), with text-search fallback.",
-            "Evals: retrieval recall@5 0.963 on the tuning set and 0.615 on a frozen held-out set (in the test suite); agent eval against the real API, 13/13 cases at ~US$0.0003 per question.",
-            "Explicit consent, behind a feature flag, privacy policy naming Anthropic as processor; email never sent to the model."
-          ]
-        },
-        {
-          name: "Integrations", stack: [],
-          bullets: [
-            "WhatsApp channel (Meta Cloud API) with rule-based Portuguese free-text capture, no LLM.",
-            "MCP server (Streamable HTTP) so AI assistants can read and write the app's data, every call scoped to the user and group.",
-            "Receipt OCR with Tesseract, measured against 42 synthetic receipts with an answer key; public data from the Brazilian Central Bank and IBGE."
-          ]
-        },
-        {
-          name: "Infrastructure", stack: [],
-          bullets: [
-            "Single Arm VM on Hetzner, deployed with Kamal and pull-based automatic deploys; daily pg_dump backups.",
-            "Installable PWA with offline awareness and feature flags; per-route request metrics and a query-budget test that fails when a list screen starts querying per row.",
-            "Built with an AI agent workflow: Claude Code subagents for UX, UI, mobile and performance, verified with Playwright."
-          ]
-        }
-      ]
-    },
-    {
       role: "Senior Software Engineer", company: "TridentAB (by SmartFlowLabs)",
-      when: "Aug 2021 – Jun 2023", place: "Quebec, Canada", flag: "🇨🇦", remote: "Contract · part-time", canada: true,
+      when: "May 2022 – Jul 2023", place: "Quebec, Canada", flag: "🇨🇦", remote: "Contract · part-time", canada: true,
       stack: ["React", "Node.js", "Shopify", "MongoDB", "Heroku"],
       note: "Part-time contract, fully remote while traveling across South America. E-commerce tooling for Shopify merchants; also did product management tasks.",
       projects: [
@@ -442,15 +414,13 @@
       ]
     },
     {
-      role: "Tech Lead", company: "Vizir Software Studio",
-      when: "Jun 2020 – Jul 2021", place: "São Paulo, Brazil", flag: "🇧🇷", remote: "Remote",
-      stack: [],
-      note: "Led the team's code reviews, mentored engineers, prioritized work with project managers and onboarded new engineers.",
-      projects: []
+      role: "Gap Year", company: "Sabbatical Year",
+      when: "Jan 2021 – May 2022", place: "", flag: "", remote: null,
+      stack: [], note: "", projects: []
     },
     {
       role: "Senior Software Engineer", company: "Vizir Software Studio",
-      when: "Oct 2014 – May 2020", place: "São Paulo, Brazil", flag: "🇧🇷", remote: null,
+      when: "Mar 2013 – Jan 2021", place: "São Paulo, Brazil", flag: "🇧🇷", remote: "Remote",
       stack: ["Ruby on Rails", "Elasticsearch", "AWS", "Hadoop", "Terraform", "React", "Node.js", "Vue.js", "AngularJS", "TypeScript", "Python"],
       note: "Several clients and stacks.",
       projects: [
@@ -481,18 +451,6 @@
           bullets: ["Built an interactive Rails + AngularJS quiz that captures reader leads."]
         }
       ]
-    },
-    {
-      role: "Software Engineer", company: "VTX Software",
-      when: "Mar 2014 – Oct 2014", place: "São Paulo, Brazil", flag: "🇧🇷", remote: null,
-      stack: ["Node.js"], note: "", projects: [
-        { name: "Mobile wallet API", stack: ["Node.js"], bullets: ["Maintained the Node.js API for a mobile wallet product."] }
-      ]
-    },
-    {
-      role: "Software Engineer", company: "Vizir Software Studio",
-      when: "Nov 2011 – Mar 2014", place: "São Paulo, Brazil", flag: "🇧🇷", remote: null,
-      stack: ["Ruby on Rails", "jQuery"], note: "Built web applications in Ruby on Rails and jQuery.", projects: []
     },
     {
       role: "Software Engineer", company: "i9Tec",
@@ -549,7 +507,7 @@
         </div>
         <div class="meta">
           <span>${j.when}</span>
-          <span class="${cls}">${j.flag} ${j.place}</span>
+          ${j.place ? `<span class="${cls}">${j.flag} ${j.place}</span>` : ""}
           ${j.remote ? `<span class="remote">${j.remote}</span>` : ""}
         </div>
       </div>
