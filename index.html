@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jefferson Fernandes | Senior Backend Engineer · Ruby on Rails, PostgreSQL</title>
-<meta name="description" content="Senior backend engineer with 12+ years in software and over a decade of Ruby on Rails. PostgreSQL performance and zero-downtime upgrades. Remote for Canadian companies since 2022.">
+<title>Jefferson Fernandes | Senior Backend Engineer · Ruby on Rails, PostgreSQL, AI agents &amp; MCP</title>
+<meta name="description" content="Senior backend engineer with 12+ years in software and over a decade of Ruby on Rails. PostgreSQL performance, zero-downtime upgrades, AI agents and MCP. Remote for Canadian companies since 2022.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
@@ -125,6 +125,9 @@
   .edu { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 22px; }
   .edu h3 { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; }
   .edu p { color: var(--ink-soft); font-size: .92rem; margin-top: 4px; }
+  .edu ul { margin: 8px 0 0; padding-left: 20px; font-size: .92rem; }
+  .edu li { margin-top: 3px; }
+  .edu + .edu { margin-top: 12px; }
 
   /* Contact */
   .contact { font-size: .95rem; display: flex; flex-wrap: wrap; gap: 10px 22px; }
@@ -203,8 +206,8 @@
     </div>
     <div class="hero-text">
     <h1>Jefferson Fernandes</h1>
-    <p class="role">Senior Backend Engineer · Ruby on Rails · PostgreSQL performance</p>
-    <p class="intro">I've been building backends with Ruby on Rails for over a decade, and for the last few years I've worked remotely for Canadian companies. I keep Rails platforms fast and up to date, and I tune PostgreSQL performance, from slow queries to indexes.</p>
+    <p class="role">Senior Backend Engineer · Ruby on Rails · PostgreSQL performance · AI agents &amp; MCP</p>
+    <p class="intro">I've been building backends with Ruby on Rails for over a decade, and for the last few years I've worked remotely for Canadian companies. I keep Rails platforms fast and up to date, and I tune PostgreSQL performance, from slow queries to indexes. I also build with AI: my own product runs an AI assistant and an MCP server in production.</p>
     <p class="intro">São Paulo, Brazil · UTC−3 · remote</p>
     <div class="markets" aria-label="Markets worked in">
       <span class="market">🇨🇦 Canada · 100% remote, 2 companies</span>
@@ -249,6 +252,15 @@
 <section class="block" id="projects">
   <div class="wrap">
     <h2>Projects</h2>
+    <div class="edu">
+      <h3>meajudaí</h3>
+      <p>Household finance app (Ruby on Rails 8, PostgreSQL) that I built and operate in production · 2026 – present</p>
+      <ul>
+        <li>AI assistant with a hand-written tool-calling loop on the Anthropic API. Every write is a proposal that a person confirms.</li>
+        <li>Per-user consent and weekly quotas.</li>
+        <li>MCP server so external assistants can read and write the app’s data, scoped to the user and group.</li>
+      </ul>
+    </div>
     <div class="edu">
       <h3>Active Object</h3>
       <p><a href="https://github.com/offjeff91/active_object" target="_blank" rel="noopener">github.com/offjeff91/active_object</a> · Ruby · May 2025 – present</p>
