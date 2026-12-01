@@ -129,6 +129,16 @@
   .edu li { margin-top: 3px; }
   .edu + .edu { margin-top: 12px; }
 
+  .edu.proj-main { background: #fdf6df; border-color: var(--amber); border-left: 4px solid var(--amber); margin-bottom: 12px; }
+  .proj-main .pill { display: inline-block; margin-bottom: 6px; }
+  .proj-main .proj-stack { font-family: var(--mono); font-size: .78rem; }
+  .proj-links { margin-top: 14px !important; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+  .btn { display: inline-block; padding: 9px 14px; border-radius: 6px; background: var(--ink); color: var(--paper); text-decoration: none; font-size: .9rem; font-weight: 500; border: 1px solid var(--ink); }
+  .btn:hover { background: var(--moss); color: #fff; }
+  .btn.alt { background: var(--card); color: var(--ink); }
+  .btn.alt:hover { background: var(--ink); color: var(--paper); }
+  .latest { margin-top: 14px; font-size: .92rem; }
+
   /* Contact */
   .contact { font-size: .95rem; display: flex; flex-wrap: wrap; gap: 10px 22px; }
   footer.site { border-top: 1px solid var(--rule); padding: 24px 0 36px; font-size: .85rem; color: var(--ink-soft); }
@@ -153,8 +163,8 @@
     <a class="brand" href="#top">JF</a>
     <ul>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
       <li><a href="#stack">Stack</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -218,6 +228,7 @@
       <button type="button" data-focus="PostgreSQL">PostgreSQL</button>
       <button type="button" data-focus="PgHero">Query tuning</button>
     </div>
+    <p class="latest">Latest: <a href="#projects">meajudaí</a>, a Rails 8 app I built and run — demo and write-up.</p>
     <div class="hero-links">
       <a href="mailto:offjeff91@gmail.com">offjeff91@gmail.com</a>
       <a href="https://www.linkedin.com/in/jeffersonfernandes91" target="_blank" rel="noopener">LinkedIn</a>
@@ -234,6 +245,33 @@
   </div>
 </section>
 
+<section class="block" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="edu proj-main">
+      <span class="pill">Featured</span>
+      <h3>meajudaí — household money and tasks, solo-built, in production</h3>
+      <p>A Rails 8 app that helps Brazilian households split expenses, track bills and plan together. Live since Nov 2026; designed, built and operated alone.</p>
+      <ul>
+        <li>Split-expense balances come from a single point of calculation, so two screens never show different numbers; bank-statement import.</li>
+        <li>AI agent built in Ruby inside the Rails app: hand-written tool-calling loop on the Anthropic API, with every write a proposal that a person confirms. Per-person consent and weekly quota counted in the database, plus an optional monthly spend brake.</li>
+        <li>MCP server so external assistants can read and write the app’s data, scoped to the user and group.</li>
+        <li>Offline-capable PWA with a send queue; one PostgreSQL for data, jobs, cache and websockets (Solid Queue, Solid Cache, Solid Cable).</li>
+        <li>Self-hosted deploy with Kamal on a VM that pulls and deploys on its own; account export and deletion (LGPD). Retired a set of features and removed about 95k lines in 9 PRs, each deployed on its own.</li>
+      </ul>
+      <p class="proj-stack">Ruby on Rails 8 · PostgreSQL · Hotwire · Solid Queue/Cache/Cable · Kamal · Hetzner · Anthropic API · MCP · PWA</p>
+      <p class="proj-links">
+        <a class="btn" href="https://app.meajud.ai/" target="_blank" rel="noopener">Try the demo — no sign-up</a>
+        <a class="btn alt" href="https://app.meajud.ai/how-it-was-built" target="_blank" rel="noopener">How it was built</a>
+      </p>
+    </div>
+    <div class="edu">
+      <h3>Active Object</h3>
+      <p><a href="https://github.com/offjeff91/active_object" target="_blank" rel="noopener">github.com/offjeff91/active_object</a> · Ruby · May 2025 – present</p>
+    </div>
+  </div>
+</section>
+
 <section class="block" id="education">
   <div class="wrap">
     <h2>Education</h2>
@@ -245,25 +283,6 @@
     <div class="edu">
       <h3>Postgraduate studies in Political Science</h3>
       <p>FESPSP - Fundação Escola de Sociologia e Política de São Paulo · Aug 2025 – Dec 2026</p>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="projects">
-  <div class="wrap">
-    <h2>Projects</h2>
-    <div class="edu">
-      <h3>meajudaí</h3>
-      <p>Household finance app (Ruby on Rails 8, PostgreSQL) that I built and operate in production · 2026 – present</p>
-      <ul>
-        <li>AI agent built in Ruby inside the Rails app: hand-written tool-calling loop on the Anthropic API, with every write a proposal that a person confirms.</li>
-        <li>Per-user consent and weekly quotas.</li>
-        <li>MCP server so external assistants can read and write the app’s data, scoped to the user and group.</li>
-      </ul>
-    </div>
-    <div class="edu">
-      <h3>Active Object</h3>
-      <p><a href="https://github.com/offjeff91/active_object" target="_blank" rel="noopener">github.com/offjeff91/active_object</a> · Ruby · May 2025 – present</p>
     </div>
   </div>
 </section>
