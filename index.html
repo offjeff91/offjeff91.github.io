@@ -257,7 +257,7 @@
         <li>AI agent built in Ruby inside the Rails app: hand-written tool-calling loop on the Anthropic API, with every write a proposal that a person confirms. Per-person consent and weekly quota counted in the database, plus an optional monthly spend brake.</li>
         <li>MCP server so external assistants can read and write the app’s data, scoped to the user and group.</li>
         <li>Offline-capable PWA with a send queue; one PostgreSQL for data, jobs, cache and websockets (Solid Queue, Solid Cache, Solid Cable).</li>
-        <li>Self-hosted deploy with Kamal on a VM that pulls and deploys on its own; account export and deletion (LGPD). Removed about 95k lines of unused code in 9 PRs without taking production down.</li>
+        <li>Self-hosted deploy with Kamal on a VM that pulls and deploys on its own; account export and deletion (LGPD). Retired a set of features and removed about 95k lines in 9 PRs, each deployed on its own.</li>
       </ul>
       <p class="proj-stack">Ruby on Rails 8 · PostgreSQL · Hotwire · Solid Queue/Cache/Cable · Kamal · Hetzner · Anthropic API · MCP · PWA</p>
       <p class="proj-links">
