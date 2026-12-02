@@ -251,10 +251,10 @@
     <div class="edu proj-main">
       <span class="pill">Featured</span>
       <h3>meajudaí — household money and tasks, solo-built, in production</h3>
-      <p>A Rails 8 app that helps Brazilian households split expenses, track bills and plan together. Live since Nov 2026; designed, built and operated alone.</p>
+      <p>A Rails 8 app that helps Brazilian households split expenses, track bills and plan together. Live since Nov 2026; designed and operated solo, built with AI-assisted development (Claude Code).</p>
       <ul>
         <li>Split-expense balances come from a single point of calculation, so two screens never show different numbers; bank-statement import.</li>
-        <li>AI agent built in Ruby inside the Rails app: hand-written tool-calling loop on the Anthropic API, with every write a proposal that a person confirms. Per-person consent and weekly quota counted in the database, plus an optional monthly spend brake.</li>
+        <li>AI agent in Ruby inside the Rails app, built with AI-assisted development: a tool-calling loop directly on the Anthropic API (no agent framework), where every write is a proposal that a person confirms. Per-person consent and weekly quota counted in the database, plus an optional monthly spend brake.</li>
         <li>MCP server so external assistants can read and write the app’s data, scoped to the user and group.</li>
         <li>Offline-capable PWA with a send queue; one PostgreSQL for data, jobs, cache and websockets (Solid Queue, Solid Cache, Solid Cable).</li>
         <li>Self-hosted deploy with Kamal on a VM that pulls and deploys on its own; account export and deletion (LGPD). Retired a set of features and removed about 95k lines in 9 PRs, each deployed on its own.</li>
