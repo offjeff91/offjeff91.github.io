@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Rebuilds Jefferson_Fernandes-CV.pdf from cv/cv.html.
+# Uses a Chromium/Chrome binary (CHROME_BIN, or found on PATH); falls back to Playwright.
+# Usage: bin/build-cv [output.pdf]
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+src="$root/cv/cv.html"
+out="${1:-$root/Jefferson_Fernandes-CV.pdf}"
+case "$out" in /*) ;; *) out="$PWD/$out" ;; esac
+
+chrome="${CHROME_BIN:-}"
+if [ -z "$chrome" ]; then
+  for c in google-chrome google-chrome-stable chromium chromium-browser chrome \
+           "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+           "/Applications/Chromium.app/Contents/MacOS/Chromium"; do
+    if command -v "$c" >/dev/null 2>&1 || [ -x "$c" ]; then chrome="$c"; break; fi
+  done
+fi
+
+if [ -n "$chrome" ]; then
+  echo "Using $chrome" >&2
+  "$chrome" --headless --disable-gpu --no-sandbox --no-pdf-header-footer \
+    --print-to-pdf="$out" "file://$src" >/dev/null 2>&1
+else
+  echo "No Chrome/Chromium on PATH (set CHROME_BIN); trying Playwright" >&2
+  NODE_PATH="${NODE_PATH:-$(npm root -g)}" SRC="$src" OUT="$out" node -e '
+    const { chromium } = require("playwright");
+    (async () => {
+      const b = await chromium.launch();
+      const p = await b.newPage();
+      await p.goto("file://" + process.env.SRC);
+      await p.pdf({ path: process.env.OUT, preferCSSPageSize: true, printBackground: true });
+      await b.close();
+    })();'
+fi
+echo "Wrote $out" >&2
