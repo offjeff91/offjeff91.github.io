@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Jefferson Fernandes | Currículo</title>
+<style>
+@page { size: A4; margin: 14mm 17mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", "Times New Roman", serif; font-size: 10pt; color: #111; line-height: 1.3; margin: 0; }
+a { color: #2f6b55; text-decoration: none; }
+h1 { font-size: 20pt; margin: 0; }
+.sub { color: #2f6b55; font-size: 12pt; }
+.contact { color: #2f6b55; font-size: 9pt; }
+.sep { color: #999; }
+h2 { color: #2f6b55; font-size: 12.5pt; font-weight: normal; margin: 12px 0 5px; padding-bottom: 4px; border-bottom: .5px solid #bbb; break-after: avoid; }
+.job { margin-top: 9px; break-inside: avoid-page; }
+.head { font-weight: bold; }
+.head .dt, .head .pl { font-weight: normal; color: #555; }
+.co { font-style: italic; color: #2f6b55; }
+.sub-role { margin-top: 5px; }
+.stack { color: #666; font-size: 9pt; }
+ul { margin: 4px 0 0; padding-left: 16px; }
+li { margin: 2px 0; }
+.pn { font-weight: bold; }
+p { margin: 4px 0; }
+</style></head><body>
+<h1>Jefferson Fernandes</h1>
+<div class="sub">Engenheiro Backend Sênior (Ruby on Rails · PostgreSQL · IA)</div>
+<div class="contact">São Paulo, Brasil (UTC−3), remoto <span class="sep">·</span> <a href="mailto:offjeff91@gmail.com">offjeff91@gmail.com</a> <span class="sep">·</span> <a href="https://linkedin.com/in/jeffersonfernandes91">linkedin.com/in/jeffersonfernandes91</a> <span class="sep">·</span> <a href="https://offjeff91.github.io">offjeff91.github.io</a></div>
+
+<h2>Resumo</h2>
+<p>Engenheiro backend sênior com mais de 12 anos em software e mais de uma década de Ruby on Rails, trabalhando remotamente para empresas canadenses desde 2022. Mantém plataformas Rails rápidas e atualizadas, incluindo upgrades sem downtime para o Rails 8. Otimiza a performance do PostgreSQL, da análise de queries lentas a índices direcionados. Constrói funcionalidades de IA com agentes em Rails: um assistente e um servidor MCP em produção, em um produto próprio.</p>
+
+<h2>Experiência</h2>
+
+<div class="job">
+<div class="head">ElectionBuddy, Engenheiro de Software Sênior (100% remoto) <span class="sep">|</span> <span class="dt">jul 2023 – atual</span> <span class="sep">|</span> <span class="pl">Alberta, Canadá</span></div>
+<div class="stack"><i>Plataforma de votação online: mais de 20 milhões de votos registrados, 184 países, 60 idiomas, nota média de clientes de 4,9/5.</i></div>
+<div class="stack">Stack: Ruby on Rails, PostgreSQL, AWS, Redis, Sidekiq, AG Grid, Datadog, PgHero, Claude Code</div>
+<ul>
+<li>Otimizei a performance do PostgreSQL por iniciativa própria: encontrei queries lentas com Datadog e PgHero, removi índices não utilizados e adicionei índices direcionados; um índice em convites (invitations) deixou as buscas por chave de acesso 99% mais rápidas.</li>
+<li>Liderei o upgrade para Ruby 4.0, Rails 8 e uma versão atual do Sidekiq sem downtime, usando IA (Claude Code) para verificar cada etapa e soak testing antes de cada rollout.</li>
+<li>Levei a aplicação do MVP à produção na AWS e mantive as versões do Ruby e os padrões de código atualizados.</li>
+<li>Implementei restrições de resultados por plano, ligadas à cobrança, o que impulsionou upgrades para planos superiores.</li>
+<li>Propus, prototipei e apresentei uma visão de calendário para organizadores de eleições; iterei com base no feedback do time e levei para produção.</li>
+<li>Reconstruí todas as telas de dados com AG Grid, com busca, filtros e navegação melhores sobre grandes volumes de dados.</li>
+<li>Construí a integração com a API de HOA, a importação em massa de eleitores para o PostgreSQL e funcionalidades de quórum para eleições.</li>
+<li>Revisei código e orientei desenvolvedores juniores; fui responsável pelos meus projetos do planejamento à entrega.</li>
+</ul></div>
+
+<div class="job">
+<div class="head">TridentAB (by SmartFlowLabs), Engenheiro de Software Sênior (contrato, meio período, remoto) <span class="sep">|</span> <span class="dt">mai 2022 – jul 2023</span> <span class="sep">|</span> <span class="pl">Quebec, Canadá</span></div>
+<div class="stack">Stack: React, Node.js, Shopify, MongoDB, Heroku</div>
+<ul>
+<li>Construí testes A/B para os produtos de lojistas Shopify e um editor visual em React que permite aos compradores alterar elementos da loja.</li>
+<li>Integrei o sistema de agendamento (Node.js) com uma API de filas externa.</li>
+<li>Configurei CI/CD do GitHub para o Heroku; fiz o deploy e a manutenção de um cluster MongoDB. Também cuidei de tarefas de gestão de produto.</li>
+</ul></div>
+
+<div class="job">
+<div class="head">Pausa na carreira: viagem pela América do Sul <span class="sep">|</span> <span class="dt">jan 2021 – mai 2022</span></div>
+</div>
+
+<div class="job">
+<div class="head">Vizir Software Studio, Engenheiro de Software Sênior (remoto) <span class="sep">|</span> <span class="dt">mar 2013 – jan 2021</span> <span class="sep">|</span> <span class="pl">São Paulo, Brasil</span></div>
+<div class="stack"><i>Vários clientes e stacks.</i></div>
+<div class="stack">Stack: Ruby on Rails, PostgreSQL, React, Node.js, TypeScript, GraphQL, Python, Vue.js, AngularJS, AWS, Terraform, Elasticsearch</div>
+<ul>
+<li>Abril Big Data: projetei e fiz o deploy de um pipeline de ETL do Amazon S3 para o Elasticsearch com AWS Data Pipeline, escrevi um script batch em Apache Pig e construí o app Rails que executa queries complexas sobre os dados processados.</li>
+<li>CargoX: trabalhei com GraphQL; integrei uma API de OCR para acelerar a validação de documentos; migrei a infraestrutura de nuvem para a AWS, gerenciada com Terraform.</li>
+<li>JCPM: construí um microsserviço no AWS Lambda (Node.js, Terraform) para um marketplace que conecta varejistas entre plataformas de e-commerce.</li>
+<li>Jornal do Comércio: construí um quiz interativo em Rails + AngularJS que captura leads de leitores.</li>
+</ul>
+</div>
+
+<h2>Projetos</h2>
+<div class="job">
+<div class="head">meajudaí <span class="sep">|</span> Ruby on Rails 8, PostgreSQL, Hotwire, Kamal, Anthropic API <span class="sep">|</span> <span class="dt">nov 2026 – atual</span> <span class="sep">|</span> <a href="https://app.meajud.ai">app.meajud.ai</a></div>
+<p>App de finanças e tarefas domésticas em produção, projetado e operado sozinho e construído com desenvolvimento assistido por IA (Claude Code): saldos de despesas divididas, importação de extrato bancário, um agente de IA em Ruby dentro do app (loop de tool calling direto na API da Anthropic, sem framework de agentes) em que toda escrita é uma proposta confirmada por uma pessoa, um servidor MCP, um PWA com suporte offline e exportação e exclusão de dados (LGPD). Deploy auto-hospedado com Kamal.</p></div>
+<div class="job">
+<div class="head">classifier <span class="sep">|</span> Rust <span class="sep">|</span> <span class="dt">nov 2026 – atual</span> <span class="sep">|</span> <a href="https://github.com/offjeff91/classifier">github.com/offjeff91/classifier</a></div>
+<p>Um classificador de texto escrito do zero em Rust, sem dependências. Feito para aprender Rust e os fundamentos de machine learning: um perceptron hoje, regressão logística em seguida.</p></div>
+
+<h2>Tecnologias</h2>
+<p><b>Linguagens:</b> Ruby, SQL, JavaScript, TypeScript, Python.</p>
+<p><b>Backend:</b> Ruby on Rails, Sidekiq (jobs em segundo plano), Solid Queue/Cache/Cable, Hotwire, Node.js, APIs REST, GraphQL.</p>
+<p><b>Dados:</b> PostgreSQL (otimização de queries, indexação), Redis, Elasticsearch, MongoDB.</p>
+<p><b>IA:</b> aplicações com LLMs (API Claude da Anthropic), agentes de IA e tool calling, servidores Model Context Protocol (MCP), desenvolvimento assistido por LLMs (Claude Code).</p>
+<p><b>Nuvem e DevOps:</b> AWS (S3, Lambda), Terraform, Docker, Kamal, Heroku, GitHub Actions, CI/CD, Datadog, PgHero.</p>
+<p><b>Frontend e testes:</b> React, Vue.js, AngularJS, AG Grid, HTML, CSS, PWA, Shopify, Playwright.</p>
+
+<h2>Formação</h2>
+<p><b>Bacharelado em Sistemas de Informação</b> <span class="sep">|</span> Universidade de São Paulo (USP) <span class="sep">|</span> mar 2010 – dez 2014</p>
+<p>Extracurricular: organizei eventos de tecnologia no campus e ministrei duas vezes uma introdução a Ruby on Rails.</p>
+
+<h2>Idiomas</h2>
+<p>Inglês (fluente), Espanhol (fluente), Francês (proficiência profissional limitada), Português (nativo).</p>
+</body></html>
